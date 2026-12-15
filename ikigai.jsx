@@ -52,7 +52,7 @@ const RAW = {
       },
       {
         "t": "Craft cocktails & home cooking",
-        "e": "Dark espresso martini reverse-engineered from Cucina 38 (North Attleboro), Licor 43 Chocolate variant optimization, Ninja Combi kitchen experiments"
+        "e": "Dark espresso martini reverse-engineered from a favorite local restaurant, Licor 43 Chocolate variant optimization, Ninja Combi kitchen experiments"
       },
       {
         "t": "Dreaming about the Caribbean",
@@ -68,11 +68,11 @@ const RAW = {
       },
       {
         "t": "macOS power-user automation",
-        "e": "Hazel developer — binary plist predicate debugging, complex file organization rule systems, Aiphone intercom setup"
+        "e": "Hazel developer — binary plist predicate debugging, complex file organization rule systems"
       },
       {
         "t": "Dog parent & settling into a new home in Massachusetts",
-        "e": "Moved from Bay Area to North Attleborough, MA — setting up Xfinity, Aiphone intercom, new furniture from Cardi's, Dogtopia and Petco vet visits for my pup"
+        "e": "Moved from the Bay Area to Massachusetts with my pup, and still making the new place feel like home"
       },
       {
         "t": "Optimizing tools to their absolute limit",
@@ -218,7 +218,7 @@ const RAW = {
       },
       {
         "t": "Hiring processes that assess real capability",
-        "e": "My interview rubrics measure transferable skills, not keyword bingo. The SaaS-gap analysis for the Hasbro candidate is what hiring should look like everywhere."
+        "e": "My rubrics measure real work, not keyword bingo. FieldOps grades junior engineers on real pull requests (authorization, operational readiness, PR hygiene), and my Web Security course ends with CTF challenges and a reflection interview, not a multiple-choice exam."
       }
     ]
   },
