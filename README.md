@@ -4,19 +4,19 @@ My ikigai: what I love, what I'm good at, what I can be paid for, and what the w
 
 **See the page:** [droxey.com/ikigai](https://droxey.com/ikigai/)
 
-**First version:** [droxey.com/ikigai/original](https://droxey.com/ikigai/original/)
+**New version:** [droxey.com/ikigai/v2](https://droxey.com/ikigai/v2/)
 
 ## What's here
 
 | File | What it is |
 |---|---|
-| [`index.html`](index.html) | The interactive page. GitHub Pages serves this file. |
+| [`index.html`](index.html) | The first version of the page, served at the root. |
+| [`v2/index.html`](v2/index.html) | The new version, built from `ikigai.json`. |
 | [`ikigai.md`](ikigai.md) | The same ikigai as text, with a diagram. |
 | [`ikigai.json`](ikigai.json) | The content. Every change starts here. |
 | [`ikigai.jsx`](ikigai.jsx) | The page as a React component, for previews and review. |
 | [`AGENTS.md`](AGENTS.md) | The prompt that builds an ikigai like this one for anyone. |
 | [`ikigai-template.jsx`](ikigai-template.jsx) | The empty page template that the prompt fills in. |
-| [`original/index.html`](original/index.html) | The first version of the page, kept as it was apart from privacy edits. |
 
 ## Make your own
 
@@ -27,4 +27,4 @@ My ikigai: what I love, what I'm good at, what I can be paid for, and what the w
 
 ## Changing this page
 
-Edit `ikigai.json`, rebuild `ikigai.jsx` from `ikigai-template.jsx`, then compile `index.html` with the two edits listed in Step 5 of `AGENTS.md`. Pushing to `main` redeploys the page.
+Edit `ikigai.json`, rebuild `ikigai.jsx` from `ikigai-template.jsx`, then compile `v2/index.html` with the two edits listed in Step 5 of `AGENTS.md`. Pushing to `main` redeploys the page.
