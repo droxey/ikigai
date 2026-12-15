@@ -1,0 +1,277 @@
+{
+  "meta": {
+    "name": "Dani Roxberry",
+    "roles": "Professor · CTO · Patent Holder · Hardware Hacker · AI Whisperer · Educator · Dog Parent · Massachusetts",
+    "stats": [
+      [
+        "22+",
+        "years shipping"
+      ],
+      [
+        "7",
+        "years teaching"
+      ]
+    ]
+  },
+  "quadrants": {
+    "love": [
+      {
+        "t": "Teaching & mentoring students hands-on",
+        "e": "7 years at Dominican, 90 NPS at Make School, open-source curriculum at @Tech-at-DU, reveal-md lesson plans with emoji-prefixed agendas"
+      },
+      {
+        "t": "Building distributed infrastructure from scratch",
+        "e": "4-node Docker Swarm across Chicago/Seattle/LA/NY + France watchdog, CapRover portal, Prometheus/Grafana/Loki observability, Cloudflare tunnels, restic→Backblaze B2 backups, Uptime Kuma + Gatus external monitoring"
+      },
+      {
+        "t": "Hardware tinkering — ESP32, XIAO nRF52, ZimaBoard, Ender 3",
+        "e": "BumpBand firmware prototyping (BLE+NFC hybrid), droxeybot 3D printer, Arduino experiments, physical hardware lab at Make School"
+      },
+      {
+        "t": "AI agent systems — deploying, securing, orchestrating",
+        "e": "OpenClaw security-maximal deployment (Squid egress proxy, Docker sandboxing, capability dropping, DM pairing codes), Ansible monitoring roles (875 lines), AgentAdventure skill (AI agents as WorkAdventure avatars)"
+      },
+      {
+        "t": "Prompt engineering & shaping LLM behavior",
+        "e": "Created PRISM v2.2 methodology (24K char system prompt), token optimization research (38% reduction), progressive autonomy strategies from Anthropic research"
+      },
+      {
+        "t": "Organizing hackathons & building virtual worlds",
+        "e": "Week-long hackathons via Tech at DU, WorkAdventure + LiveKit for 50 concurrent users (migrated from Jitsi — 3 deployment versions, each more hardened), custom pixel-art icons, CapRover one-click apps"
+      },
+      {
+        "t": "Open source tooling & DevOps automation",
+        "e": "Personal repos: awesome-teachcode (17★), droxeybot (10★), muteme (5★), goslackit (5★), captools (4★), litebrite (4★), docsify-course (4★), spacepretzel (3★). Teaching repos at @Tech-at-DU: ACS-4220-AI-Engineering, ACS-3230-Capture-the-Flag, ACS-3320-Web-Design, ACS-2330-Responsive-Web-Design, d3-tutorial, React-Express-Tutorial, js-practice"
+      },
+      {
+        "t": "Tarot, astrology & spiritual practice",
+        "e": "Daily draws with natal chart integration (Sag↑ Cancer☉ Scorpio☽), past/present/future spreads, deep 1st house stellium analysis"
+      },
+      {
+        "t": "Craft cocktails & home cooking",
+        "e": "Dark espresso martini reverse-engineered from Cucina 38 (North Attleboro), Licor 43 Chocolate variant optimization, Ninja Combi kitchen experiments"
+      },
+      {
+        "t": "Dreaming about the Caribbean",
+        "e": "Exploring what it takes to work remotely from the islands — Starlink, travel routers, residency programs, and honest conversations about whether it's realistic"
+      },
+      {
+        "t": "Gaming, puzzles & playful tech",
+        "e": "Pokémon GO daily player (built a complete 2026 search filter cheat sheet), Word Jumble solver, WorkAdventure 16-bit virtual spaces for gamified student engagement"
+      },
+      {
+        "t": "Lifestyle exploration & human connection",
+        "e": "BumpBand born from 'tech that works at the pool — no phone required', a belief that technology should connect people face-to-face, not isolate them behind screens"
+      },
+      {
+        "t": "macOS power-user automation",
+        "e": "Hazel developer — binary plist predicate debugging, complex file organization rule systems, Aiphone intercom setup"
+      },
+      {
+        "t": "Dog parent & settling into a new home in Massachusetts",
+        "e": "Moved from Bay Area to North Attleborough, MA — setting up Xfinity, Aiphone intercom, new furniture from Cardi's, Dogtopia and Petco vet visits for my pup"
+      },
+      {
+        "t": "Optimizing tools to their absolute limit",
+        "e": "Claude Code: 5-layer CLAUDE.md architecture, modular rules/skills/hooks, progressive autonomy tiers, allowedTools config. Hazel: binary plist debugging. Grain: built a Go CLI exporter. reveal-md + Docsify for teaching. Warp terminal themes."
+      }
+    ],
+    "good": [
+      {
+        "t": "22+ years full-stack engineering across 10+ languages",
+        "e": "Python, Go, C#, PHP, Django, .NET, React, Node, Bash — UC Berkeley grad, CTO at FrameBuzz, Lead Technology Officer at Make School, Lecturer at Dominican University"
+      },
+      {
+        "t": "Docker Swarm architecture & container orchestration",
+        "e": "4×8GB nodes with placement constraints, overlay networking, CapRover app deployments, volume management, service health checks"
+      },
+      {
+        "t": "Security auditing & defense-in-depth hardening",
+        "e": "25-finding Go audit (grain-exporter: 54 test functions, 1240 lines of test code), OpenClaw hardening (capability dropping, Squid egress proxy, sandbox isolation), WorkAdventure security scan"
+      },
+      {
+        "t": "Full-stack observability engineering",
+        "e": "Prometheus + Grafana + Loki deployment, Promtail per node, node_exporter + cAdvisor, 7 alert rules, firewall-restricted endpoints, restic→B2 backups, Uptime Kuma from France as external canary, Gatus public status page"
+      },
+      {
+        "t": "Hardware prototyping — firmware to product design",
+        "e": "BumpBand: XIAO nRF52840 + BLE 5.0 + NFC hybrid, accelerometer bump detection, magnetic pogo-pin charging, 3 SKU tiers ($49/$79/$89), resort partnership channel strategy"
+      },
+      {
+        "t": "Translating complex tech into teachable curriculum",
+        "e": "Docker/DevOps (Bash→containers→compose→swarm), Go (types→templates→files→MakeUtility), Web Security (social eng→server vulns→crypto→CTF), Advanced Web Patterns (WebSockets, payment gateways, serverless), Python data structures (linked lists, merge sort, prefix trees, AVL trees) — all with reveal-md slides and Docsify course sites"
+      },
+      {
+        "t": "Patent-holder & product inventor",
+        "e": "Live streaming patent via FrameBuzz — predicted interaction patterns that became standard on Facebook Live, Twitch, and YouTube"
+      },
+      {
+        "t": "AI toolchain mastery — from prompts to agents",
+        "e": "PRISM methodology (example-driven > adjective-driven), Claude Code 5-layer config architecture, progressive autonomy tiers, OpenClaw skill development, AI avatar pipeline design"
+      },
+      {
+        "t": "Curriculum-as-product design",
+        "e": "FieldOps Django job simulator (8 tickets, PR-based grading, Skool platform), backlog modeled after how real engineering teams work, $997 cohort pricing model"
+      },
+      {
+        "t": "Resume writing & interview system design",
+        "e": "Created 12-question scored interview rubrics with make-or-break analysis, rewrote resumes that reposition careers for new roles, candidate strength/risk assessment frameworks"
+      },
+      {
+        "t": "Resourceful with money and tools",
+        "e": "Budget-conscious RackNerd VPS hosting (waits for sales), eBay selling (iPad Air M2 bundle with custom listing graphics), Apple ecosystem power user (MacBook Pro M5, tracks AAPL stock), .coach domain research for personal brand"
+      },
+      {
+        "t": "Writing voice that actually engages",
+        "e": "'Ship all the things!' energy, coach-like directness, emoji headers, active verbs, curiosity-driven vibe — consistently across 7 years of course materials and GitHub READMEs"
+      }
+    ],
+    "paid": [
+      {
+        "t": "CS Professor — Dominican University of California",
+        "e": "Applied Computer Science bachelor's program (being closed), 7 years of accumulated content: lectures, live coding demos, transcripts, GitHub repos, Google Slides"
+      },
+      {
+        "t": "CTO — technical leadership & architecture",
+        "e": "22+ years shipping production systems, distributed infrastructure design, team technical direction, patent portfolio"
+      },
+      {
+        "t": "Online courses from 7 years of teaching content",
+        "e": "AI avatar pipeline (ElevenLabs voice + HeyGen/MuseTalk video), RAG over transcripts for interactive tutoring, Teachable/Podia distribution, $130-270/mo tooling → break-even at 5-10 sales"
+      },
+      {
+        "t": "SaaS: Team Vault (developer knowledge management)",
+        "e": "5-capability bundle: web capture + markdown conversion + GitHub integration + prompt injection firewall + MCP gateway. Market at intersection of $6.4B dev tools + $13.7B knowledge mgmt + $7B AI agent infra"
+      },
+      {
+        "t": "Hardware: BumpBand (waterproof contact exchange)",
+        "e": "~$25 BOM, 3 SKU tiers, resort/event partnership channel, NFC fallback for non-owners, companion app for contact management — 'people I've met' timeline"
+      },
+      {
+        "t": "FieldOps job simulator cohorts on Skool",
+        "e": "Django + HTMX curriculum, PR-based grading, $997-1,497/cohort × 8-15 students = $48K-$132K/yr. Hybrid model: cohort fee + $99/mo alumni access"
+      },
+      {
+        "t": "Infrastructure consulting (Docker/DevOps/monitoring)",
+        "e": "CapRover deployment expertise, full observability stack design, security hardening, backup orchestration — tools and patterns I use daily in my own infrastructure"
+      },
+      {
+        "t": "AI agent deployment & security services",
+        "e": "OpenClaw defense-in-depth patterns, security audit methodology (25-finding audits), sandbox isolation, egress filtering, DM pairing code systems"
+      },
+      {
+        "t": "Patent licensing — live streaming technology",
+        "e": "Predicted live streaming interaction patterns in 2014 before Facebook Live, Twitch interactive, and YouTube existed in current form"
+      },
+      {
+        "t": "Prompt engineering consulting",
+        "e": "PRISM methodology, token optimization (38% reduction with maintained accuracy), Claude Code configuration architecture, progressive autonomy design"
+      },
+      {
+        "t": "Reselling & side income",
+        "e": "eBay listings with custom product photography and graphics (iPad Air M2 bundle), Apple ecosystem buy/sell/trade, budget-optimized infrastructure ($3/mo B2 backups, $25/yr VPS nodes)"
+      },
+      {
+        "t": "Technical interview design & hiring consultation",
+        "e": "Scored rubrics with make-or-break analysis, LinkedIn/resume deep-dive methodology, candidate risk assessment, role-specific question banks"
+      }
+    ],
+    "need": [
+      {
+        "t": "Practical CS education that ships real products",
+        "e": "My courses end with deployed apps, not toy projects. Docker course capstone: 'Dockerize a codebase and deploy on your own server.' CTF challenges, not multiple choice."
+      },
+      {
+        "t": "Safe, self-hosted AI agent infrastructure patterns",
+        "e": "OpenClaw's security posture is terrible by default. My defense-in-depth deployment guide fills a gap nobody else is documenting — and the open-source world needs it."
+      },
+      {
+        "t": "Developer knowledge management for AI-native teams",
+        "e": "No product bundles capture + conversion + security + MCP gateway. Teams are duct-taping Karakeep + Firecrawl + custom scripts. Team Vault solves this."
+      },
+      {
+        "t": "Hardware that creates human connection without screens",
+        "e": "BumpBand: two people at a pool, no phones, bump wrists, contacts exchanged. Technology that facilitates face-to-face connection instead of replacing it."
+      },
+      {
+        "t": "Accessible DevOps education beyond Big Tech gatekeeping",
+        "e": "My Docker course teaches students to deploy on $25/yr VPS instances, not $500/mo AWS setups. RackNerd + CapRover = production infrastructure any student can afford."
+      },
+      {
+        "t": "Secure-by-default deployment templates for open source",
+        "e": "My CapRover one-click apps include security hardening, credential rotation, firewall rules, health checks. Most community templates ship with default passwords and open ports."
+      },
+      {
+        "t": "Educators monetizing content without platform dependency",
+        "e": "University closing my program? My 7 years of content becomes MY asset via AI avatars + online courses. A model other professors need but don't know exists."
+      },
+      {
+        "t": "Bridging tutorials and production systems",
+        "e": "The gap between 'Hello World Docker' and 'distributed Swarm with observability' is enormous. My curriculum walks students across that gap with real infrastructure."
+      },
+      {
+        "t": "AI tool optimization that's actually documented",
+        "e": "My PRISM methodology, Claude Code config architecture, token efficiency research — this is knowledge most power users develop privately but never share."
+      },
+      {
+        "t": "Hiring processes that assess real capability",
+        "e": "My interview rubrics measure transferable skills, not keyword bingo. The SaaS-gap analysis for the Hasbro candidate is what hiring should look like everywhere."
+      }
+    ]
+  },
+  "intersections": {
+    "passion": {
+      "insight": "I genuinely enjoy building things and then figuring out how to teach others to build them too. Whether it's deploying infrastructure, tinkering with hardware, or dialing in a cocktail recipe — I tend to approach everything with the same curiosity and care. I just like understanding how things work, and I get a lot of satisfaction from sharing what I learn.",
+      "evidence": [
+        "WorkAdventure LiveKit migration (Jitsi→LiveKit, 3 versions, each more hardened)",
+        "PRISM v2.2 evolved through 5+ iterations",
+        "BumpBand architecture refined from ESP32 to XIAO nRF52840",
+        "Espresso martini: 3 recipe iterations",
+        "grain-exporter: 54 test functions across 2 security audits",
+        "Hazel rules: debugged binary plist predicates to fix file sorting logic"
+      ]
+    },
+    "mission": {
+      "insight": "I care a lot about making technology feel human and approachable. My hackathons put students in a video game world to code together. BumpBand tries to replace phone fumbling with a simple wrist bump. My courses anchor every topic to a destination project so students can see where they're headed. I think the best technology brings people together rather than isolating them.",
+      "evidence": [
+        "'Ship all the things!' teaching philosophy",
+        "WorkAdventure: '16-bit virtual space to hold student interest longer'",
+        "BumpBand: 'tech that works at the pool — no phone required'",
+        "Course design: 'every topic links to the final project so you can see where you're headed'"
+      ]
+    },
+    "profession": {
+      "insight": "I've been lucky enough to work across a lot of domains — architecting infrastructure, auditing codebases, prototyping hardware, writing curriculum, building interview systems. Most people specialize, and I respect that. I just happened to go wide and deep, and I'm grateful the dots connected. I try to bring that breadth to everything I build and teach.",
+      "evidence": [
+        "UC Berkeley → FrameBuzz (CTO) → Make School (Lead Technology Officer) → Dominican (7 years)",
+        "Top personal repos: awesome-teachcode (17★), droxeybot (10★), muteme, goslackit, captools",
+        "Tech-at-DU curriculum: ACS-4220-AI-Engineering, ACS-3230-Capture-the-Flag, ACS-3320-Web-Design, ACS-2330-Responsive-Web-Design, d3-tutorial"
+      ]
+    },
+    "vocation": {
+      "insight": "The projects I'm most excited about come from problems I've actually experienced. Team Vault started because I kept struggling to save web content for my repos. BumpBand came from wanting a simpler way to exchange contacts in person. FieldOps grew out of watching students struggle with the gap between tutorials and real work. I'm not sure any of these will be huge — but they're honest attempts to solve real problems I care about.",
+      "evidence": [
+        "Team Vault: 'I have trouble saving all the interesting stuff I find for my project repositories'",
+        "BumpBand: born from wanting simpler contact exchange in person",
+        "FieldOps: 'Students will burn Week 0-1 on boilerplate'",
+        "Online courses: 'My university is closing my program. I have 7 years of content.'",
+        "grain-exporter: needed to bulk-download meeting recordings, so I built the tool"
+      ]
+    }
+  },
+  "ikigai": {
+    "niche": "The Builder-Teacher",
+    "tagline": "I build production systems, harden them, teach others to ship their own — and maybe someday do it from somewhere warm.",
+    "description": "I've spent 22+ years building things and 7 of those years teaching others to build things too. Somewhere along the way, I picked up hardware prototyping, infrastructure, AI tooling, and a deep love for making complex topics approachable. I try to build real things, teach from experience, and share what I learn openly. I'm still figuring a lot of it out — but I think the combination of making and teaching is where I'm happiest and most useful.",
+    "factors": [
+      "I've been fortunate to work across hardware, software, infrastructure, education, AI, and prompt engineering",
+      "22 years of shipping code and 7 years of teaching it gave me a library of content I'm still learning how to share effectively",
+      "I prototype at the edges (BumpBand, OpenClaw agents, AI avatars) and teach from the center (Docker, Go, Security, Django)",
+      "I spend a lot of time thinking about how to get the most out of AI tools — PRISM, Claude Code configs, token optimization",
+      "Distributed infrastructure + remote curriculum + Caribbean daydreams = slowly building toward location independence",
+      "Every product I'm exploring comes from a problem I've actually experienced firsthand",
+      "I try to write the way I talk — direct, encouraging, and focused on getting things shipped",
+      "I enjoy wearing a lot of hats — building starter apps, deploying infrastructure, designing curriculum, and helping people prepare for interviews"
+    ]
+  }
+}
