@@ -32,12 +32,12 @@ flowchart TD
 - **Organizing hackathons & building virtual worlds** — Week-long hackathons via Tech at DU, WorkAdventure + LiveKit for 50 concurrent users (migrated from Jitsi — 3 deployment versions, each more hardened), custom pixel-art icons, CapRover one-click apps
 - **Open source tooling & DevOps automation** — Personal repos: awesome-teachcode (17★), droxeybot (10★), muteme (5★), goslackit (5★), captools (4★), litebrite (4★), docsify-course (4★), spacepretzel (3★). Teaching repos at @Tech-at-DU: ACS-4220-AI-Engineering, ACS-3230-Capture-the-Flag, ACS-3320-Web-Design, ACS-2330-Responsive-Web-Design, d3-tutorial, React-Express-Tutorial, js-practice
 - **Tarot, astrology & spiritual practice** — Daily draws with natal chart integration (Sag↑ Cancer☉ Scorpio☽), past/present/future spreads, deep 1st house stellium analysis
-- **Craft cocktails & home cooking** — Dark espresso martini reverse-engineered from Cucina 38 (North Attleboro), Licor 43 Chocolate variant optimization, Ninja Combi kitchen experiments
+- **Craft cocktails & home cooking** — Dark espresso martini reverse-engineered from a favorite local restaurant, Licor 43 Chocolate variant optimization, Ninja Combi kitchen experiments
 - **Dreaming about the Caribbean** — Exploring what it takes to work remotely from the islands — Starlink, travel routers, residency programs, and honest conversations about whether it's realistic
 - **Gaming, puzzles & playful tech** — Pokémon GO daily player (built a complete 2026 search filter cheat sheet), Word Jumble solver, WorkAdventure 16-bit virtual spaces for gamified student engagement
 - **Lifestyle exploration & human connection** — BumpBand born from 'tech that works at the pool — no phone required', a belief that technology should connect people face-to-face, not isolate them behind screens
-- **macOS power-user automation** — Hazel developer — binary plist predicate debugging, complex file organization rule systems, Aiphone intercom setup
-- **Dog parent & settling into a new home in Massachusetts** — Moved from Bay Area to North Attleborough, MA — setting up Xfinity, Aiphone intercom, new furniture from Cardi's, Dogtopia and Petco vet visits for my pup
+- **macOS power-user automation** — Hazel developer — binary plist predicate debugging, complex file organization rule systems
+- **Dog parent & settling into a new home in Massachusetts** — Moved from the Bay Area to Massachusetts with my pup, and still making the new place feel like home
 - **Optimizing tools to their absolute limit** — Claude Code: 5-layer CLAUDE.md architecture, modular rules/skills/hooks, progressive autonomy tiers, allowedTools config. Hazel: binary plist debugging. Grain: built a Go CLI exporter. reveal-md + Docsify for teaching. Warp terminal themes.
 
 ## 🔧 What I'm good at
@@ -81,7 +81,7 @@ flowchart TD
 - **Educators monetizing content without platform dependency** — University closing my program? My 7 years of content becomes MY asset via AI avatars + online courses. A model other professors need but don't know exists.
 - **Bridging tutorials and production systems** — The gap between 'Hello World Docker' and 'distributed Swarm with observability' is enormous. My curriculum walks students across that gap with real infrastructure.
 - **AI tool optimization that's actually documented** — My PRISM methodology, Claude Code config architecture, token efficiency research — this is knowledge most power users develop privately but never share.
-- **Hiring processes that assess real capability** — My interview rubrics measure transferable skills, not keyword bingo. The SaaS-gap analysis for the Hasbro candidate is what hiring should look like everywhere.
+- **Hiring processes that assess real capability** — My rubrics measure real work, not keyword bingo. FieldOps grades junior engineers on real pull requests (authorization, operational readiness, PR hygiene), and my Web Security course ends with CTF challenges and a reflection interview, not a multiple-choice exam.
 
 ## The Intersections
 
